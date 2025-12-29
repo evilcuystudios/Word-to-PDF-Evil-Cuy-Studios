@@ -1,0 +1,46 @@
+       _________________________________________________________
+      |                                                         |
+      |             EVIL CUY STUDIOS - OFFICIAL RELEASE         |
+      |_________________________________________________________|
+
+               _     _
+              (c).-.(c)      "En el morder está el poder"
+               / . . \       
+              =\__Y__/=      CONVERTIDOR DE WORD A PDF
+               /`   `\\      Version 1.0 - Stable Edition
+              /       \\     
+              \_.-._./       [By Procyon]
+              `-'   `-'
+
+    _________________________________________________________
+    
+    ¡Bienvenido al software oficial de EVIL CUY STUDIOS!
+    _________________________________________________________
+
+    ¿QUÉ ES ESTO?
+    Este es un convertidor masivo de documentos. Olvídate de 
+    abrir uno por uno. El Cuy se encarga de entrar a tu carpeta
+    y transformar cada archivo .docx en un .pdf en segundos.
+
+    INSTRUCCIONES DE USO:
+    1. Ejecuta el archivo "Convertidor de WORD a PDF - EVIL CUY STUDIOS.exe".
+    2. Admira el arte ASCII del Cuy en la terminal.
+    3. Selecciona la carpeta donde tienes tus archivos Word.
+    4. El programa hará el trabajo sucio por ti.
+    5. Presiona Enter para salir cuando el Cuy te avise.
+
+    CRÉDITOS:
+    - Desarrollo: Procyon
+    - Estudio: Evil Cuy Studios
+    - Ciclo de Desarrollo: Diciembre 2025
+    _________________________________________________________
+    
+    NOTAS TÉCNICAS:
+    - No requiere tener Python instalado (todo va en el .exe).
+    - Requiere tener Microsoft Word instalado en el sistema 
+      para realizar la conversión interna.
+    - Software distribuido bajo la filosofía del Cuy: 
+      "Rápido, letal y eficiente".
+
+    (c) 2025 Evil Cuy Studios. Todos los derechos reservados.
+    _________________________________________________________
